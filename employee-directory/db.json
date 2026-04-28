@@ -1,0 +1,7 @@
+{
+  "employees": [
+    { "id": 1, "name": "Alice Johnson", "email": "alice@acme.com", "department": "Engineering", "role": "Senior Dev", "phone": "07700900001", "joinDate": "2022-03-15", "avatar": "" },
+    { "id": 2, "name": "Bob Smith",    "email": "bob@acme.com",   "department": "Marketing",   "role": "Manager",    "phone": "07700900002", "joinDate": "2021-07-22", "avatar": "" },
+    { "id": 3, "name": "Carol White",  "email": "carol@acme.com", "department": "HR",          "role": "HR Lead",    "phone": "07700900003", "joinDate": "2023-01-10", "avatar": "" }
+  ]
+}
